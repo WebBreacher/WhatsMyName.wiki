@@ -20,4 +20,4 @@ python3 ./web_accounts_list_checker.py -u username
 
 > ⚠️ Some sites are drugs or pornography related, Consult you network admin before running this script or you can edit sites list file to remove any site.
 
-![output-example](https://i.ibb.co/9gDWwY3/output-example.png)
+![output-example](https://i.postimg.cc/sXK3ZDvX/output-example.png)
