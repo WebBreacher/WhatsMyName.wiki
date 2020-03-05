@@ -8,6 +8,9 @@ To install required python modules :
 ```
 pip3 install -r requirements.txt
 ```
+<hr> 
+
+## Check username
 
 To check username on sites using the Whatsmyname script run _Python 3_ script and replace `username` with the username you want to search for:
 
