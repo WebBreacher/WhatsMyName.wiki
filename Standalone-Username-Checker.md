@@ -1,7 +1,4 @@
-
-### 1) Standalone Username Checker
-
-#### Prerequisite
+## Prerequisite
 
 - Python 3.5+
 - Python modules:
