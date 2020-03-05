@@ -12,3 +12,4 @@ So it will execute when you call it with
 
 And then enter the username.
 
+![linux run](https://i.ibb.co/nnbR5bC/linux-run.png)
