@@ -7,3 +7,6 @@ test.com - Site behind Cloudflare
 # Removed Sites
 
 example.com - Site no longer online
+
+| Domain | URL | Issue |
+| `example.com` | `https://example.com/users/{account}` | This site is behind CloudFlare and blocks our attempts. |
