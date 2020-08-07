@@ -10,6 +10,8 @@ Site | URL | Issue
 | `DIY` | `https://diy.org/{account}` | Requires authentication |
 | `EightBit` | `http://eightbit.me/{account}` | Requires authentication |
 | `Garmin Connect` | `https://connect.garmin.com/modern/profile/{account}` | Site is down |
+| `IGN` | `https://www.ign.com/boards/members/{account}` | Requires authentication |
+
 
 
 
