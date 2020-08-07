@@ -3,3 +3,5 @@ This page documents problematic or removed sites from the project and the reason
 Site | URL | Issue
 --- | --- | ---
 | `example.com` | `https://example.com/users/{account}` | This site is behind CloudFlare and blocks our attempts. |
+| `9GAG` | `https://9gag.com/u/{account}` | Recieved a 403 error |
+| `Angellist` | `https://angel.co/p/` | Recieved a 403 error |
