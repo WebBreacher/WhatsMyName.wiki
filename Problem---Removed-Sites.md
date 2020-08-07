@@ -4,4 +4,7 @@ Site | URL | Issue
 --- | --- | ---
 | `example.com` | `https://example.com/users/{account}` | This site is behind CloudFlare and blocks our attempts. |
 | `9GAG` | `https://9gag.com/u/{account}` | Recieved a 403 error |
-| `Angellist` | `https://angel.co/p/` | Recieved a 403 error |
+| `Angellist` | `https://angel.co/p/{account}` | Recieved a 403 error |
+| `Canva` | `https://www.canva.com/p/{account}/` | Recieved a 403 error |
+
+
