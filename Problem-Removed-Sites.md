@@ -11,10 +11,14 @@ Site | URL | Issue
 | `EightBit` | `http://eightbit.me/{account}` | Requires authentication |
 | `Garmin Connect` | `https://connect.garmin.com/modern/profile/{account}` | Site is down |
 | `IGN` | `https://www.ign.com/boards/members/{account}` | Requires authentication |
+| `Instagram` | `https://www.instagram.com/{account}/` | Bad detection string | 
 | `Mixer` | `https://mixer.com/api/v1/channels/{account}` | Site doesn't exist anymore |
 | `Pixiv` | `https://www.pixiv.net/en/users/{account}/` | Requires specific numbers for users accounts |
 | `Soup.io` | `https://{account}.soup.io/rss` | Sites gets redirected to main page |
+| `Spotify` | `https://open.spotify.com/user/{account}` | False positive |
 | `Stunited` | `http://stunited.org/profile/{account}` | Requires authentication |
+| `Tinder` | `https://www.gotinder.com/@{account}` | Requires authentication |
+
 
 
 
