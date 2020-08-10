@@ -15,6 +15,7 @@ Site | URL | Issue | Date Removed
 | `Instagram` | `https://www.instagram.com/{account}/` | Requires authentication |  2020-08-10 |
 | `Mixer` | `https://mixer.com/api/v1/channels/{account}` | Site doesn't exist anymore | 2020-08-10 |
 | `Pixiv` | `https://www.pixiv.net/en/users/{account}/` | Requires specific numbers for users accounts | 2020-08-10 |
+| `Runkeeper` | `https://runkeeper.com/user/{account}/` | Requires authentication | 2020-08-10 |
 | `Soup.io` | `https://{account}.soup.io/rss` | Sites gets redirected to main page | 2020-08-10 |
 | `Spotify` | `https://open.spotify.com/user/{account}` | False positive | 2020-08-10 |
 | `Stunited` | `http://stunited.org/profile/{account}` | Requires authentication | 2020-08-10 |
