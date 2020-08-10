@@ -18,7 +18,7 @@ Site | URL | Issue
 | `Spotify` | `https://open.spotify.com/user/{account}` | False positive |
 | `Stunited` | `http://stunited.org/profile/{account}` | Requires authentication |
 | `Tinder` | `https://www.gotinder.com/@{account}` | Requires authentication |
-| `Twitter` | `https://twitter.com/{account}` | Anti-scrapping measures |
+| `Twitter` | `https://twitter.com/{account}` | Anti-scrapping measures: both `www` and `mobile` pages load HTML then load `JSON` via api. That second request has an `authorization` header that is required for the API calls. |
 
 
 
