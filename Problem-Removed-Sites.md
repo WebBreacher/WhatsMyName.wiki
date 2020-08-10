@@ -4,7 +4,7 @@ Site | URL | Issue | Date Removed
 --- | --- | --- | --- 
 | `9GAG` | `https://9gag.com/u/{account}` | Received a 403 error | 2020-08-10 |
 | `Angellist` | `https://angel.co/p/{account}` | Received a 403 error | 2020-08-10 |
-| `Audiomack` | `https://audiomack.com/{account}` | Reqyuires a time stamp and OAUTH | 2020-08-10 |
+| `Audiomack` | `https://audiomack.com/{account}` | Requires a time stamp and OAUTH | 2020-08-10 |
 | `Canva` | `https://www.canva.com/p/{account}/` | Received a 403 error | 2020-08-10 |
 | `COLOURlovers` | `https://www.colourlovers.com/lover/{account}` | Advanced Java script code prevents detection | 2020-08-10 |
 | `Delicious` | `https://del.icio.us/{account}` | Site is down | 2020-08-10 |
