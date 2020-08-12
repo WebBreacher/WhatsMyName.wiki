@@ -20,7 +20,7 @@ Site | URL | Issue | Date Removed
 | `Spotify` | `https://open.spotify.com/user/{account}` | False positive | 2020-08-10 |
 | `Stunited` | `http://stunited.org/profile/{account}` | Requires authentication | 2020-08-10 |
 | `Tinder` | `https://www.gotinder.com/@{account}` | Requires authentication | 2020-08-10 |
-| `Twitter` | `https://twitter.com/{account}` | Anti-scrapping measures: both `www` and `mobile` pages load HTML then load `JSON` via api. That second request has an `authorization` header that is required for the API calls. | 2020-08-10 |
+
 
 
 
