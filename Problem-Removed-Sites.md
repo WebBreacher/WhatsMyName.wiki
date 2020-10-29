@@ -10,7 +10,6 @@ Site | URL | Issue | Date Removed
 | `Delicious` | `https://del.icio.us/{account}` | Site is down | 2020-08-10 |
 | `DIY` | `https://diy.org/{account}` | Requires authentication | 2020-08-10 |
 | `EightBit` | `http://eightbit.me/{account}` | Requires authentication | 2020-08-10 |
-| `Garmin Connect` | `https://connect.garmin.com/modern/profile/{account}` | Site is down | 2020-08-10 |
 | `IGN` | `https://www.ign.com/boards/members/{account}` | Requires authentication | 2020-08-10 |
 | `Instagram` | `https://www.instagram.com/{account}/` | Requires authentication |  2020-08-10 |
 | `Mixer` | `https://mixer.com/api/v1/channels/{account}` | Site doesn't exist anymore | 2020-08-10 |
