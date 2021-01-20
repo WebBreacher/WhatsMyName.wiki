@@ -19,6 +19,7 @@ Site | URL | Issue | Date Removed
 | `Spotify` | `https://open.spotify.com/user/{account}` | False positive | 2020-08-10 |
 | `Stunited` | `http://stunited.org/profile/{account}` | Requires authentication | 2020-08-10 |
 | `Tinder` | `https://www.gotinder.com/@{account}` | Requires authentication | 2020-08-10 |
+| `dlive.tv` | `https://dlive.tv/{account}` | The DLiveTV site uses POSTs instead of GETs for profile data access. Because our WMN tools can only do GETs, we cannot assess this site now. In the future, if we add POST abilities, we can send something like `curl 'https://graphigo.prd.dlive.tv/' --data-binary '{"query":"query{userByDisplayName(displayname: \"Potato\") {username displayname avatar partnerStatus followers{totalCount}}}"}'` | 2021-01-20 |
 
 
 
