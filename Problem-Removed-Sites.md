@@ -9,7 +9,7 @@ Site | URL | Issue | Date Removed | Last Checked
 | `Delicious` | `https://del.icio.us/{account}` | Site is down | 2020-08-10 | 2021-01-21 |
 | `DIY` | `https://diy.org/{account}` | Requires authentication | 2020-08-10 | 2021-01-21 |
 | `dlive.tv` | `https://dlive.tv/{account}` | The DLiveTV site uses POSTs instead of GETs for profile data access. Because our WMN tools can only do GETs, we cannot assess this site now. In the future, if we add POST abilities, we can send something like `curl 'https://graphigo.prd.dlive.tv/' --data-binary '{"query":"query{userByDisplayName(displayname: \"Potato\") {username displayname avatar partnerStatus followers{totalCount}}}"}'` | 2021-01-20 |
-| `EightBit` | `http://eightbit.me/{account}` | Requires authentication | 2020-08-10 |
+| `EightBit` | `http://eightbit.me/{account}` | Requires authentication | 2020-08-10 | 2021-01-21 |
 | `IGN` | `https://www.ign.com/boards/members/{account}` | Requires authentication | 2020-08-10 |
 | `Instagram` | `https://www.instagram.com/{account}/` | Requires authentication |  2020-08-10 |
 | `Pixiv` | `https://www.pixiv.net/en/users/{account}/` | Requires specific numbers for users accounts | 2020-08-10 |
