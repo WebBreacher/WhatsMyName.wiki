@@ -12,6 +12,7 @@ Site | URL | Issue | Date Removed | Last Checked
 | `EightBit` | `http://eightbit.me/{account}` | Requires authentication | 2020-08-10 | 2021-01-21 |
 | `IGN` | `https://www.ign.com/boards/members/{account}` | Requires authentication | 2020-08-10 | 2021-01-21 |
 | `Instagram` | `https://www.instagram.com/{account}/` | Requires authentication |  2020-08-10 | 2021-01-21 |
+| `Oracle` | `https://community.oracle.com/people/{account}` | Requires authentication | 2021-01-21 |
 | `Pixiv` | `https://www.pixiv.net/en/users/{account}/` | Requires specific numbers for users accounts | 2020-08-10 | 2021-01-21 |
 | `Runkeeper` | `https://runkeeper.com/user/{account}/` | Requires authentication | 2020-08-10 | 2021-01-21 |
 | `Spotify` | `https://open.spotify.com/user/{account}` | False positive | 2020-08-10 | 2021-01-21 |
