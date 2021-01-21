@@ -3,7 +3,7 @@ This page documents problematic or removed sites from the project and the reason
 Site | URL | Issue | Date Removed | Last Checked 
 --- | --- | --- | --- | --- 
 | `9GAG` | `https://9gag.com/u/{account}` | Received a 403 error | 2020-08-10 | 2021-01-20 |
-| `Angellist` | `https://angel.co/p/{account}` | Received a 403 error | 2020-08-10 |
+| `Angellist` | `https://angel.co/p/{account}` | Received a 403 error | 2020-08-10 | 2021-01-21 |
 | `Audiomack` | `https://audiomack.com/{account}` | Requires a time stamp and OAUTH | 2020-08-10 |
 | `Canva` | `https://www.canva.com/p/{account}/` | Received a 403 error | 2020-08-10 |
 | `Delicious` | `https://del.icio.us/{account}` | Site is down | 2020-08-10 |
