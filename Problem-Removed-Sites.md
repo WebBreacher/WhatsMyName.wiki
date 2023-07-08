@@ -3,9 +3,14 @@ This page documents problematic or removed sites from the project and the reason
 Site | URL | Issue | Date Removed | Last Checked 
 --- | --- | --- | --- | --- 
 | `9GAG` | `https://9gag.com/u/{account}` | Received a 403 error | 2020-08-10 | 2021-01-20 |
+| `AllTrails` | `https://www.alltrails.com/members/{account}` | Received a 403 error | 2023-07-08 | 2023-07-08 |
 | `Angellist` | `https://angel.co/p/{account}` | Received a 403 error | 2020-08-10 | 2021-01-21 |
 | `Audiomack` | `https://audiomack.com/{account}` | Requires a time stamp and OAUTH | 2020-08-10 | 2021-01-21 |
+| `Bitbucket` | `https://bitbucket.org/{account}` | Received a 403 error | 2023-07-08 | 2023-07-08 |
+| `authorSTREAM` | `http://www.authorstream.com/{account}` | Domain parked | 2023-07-06 | 2023-07-06 |
+| `Breach Forums` | `https://breached.vc/User-{account}` | Site/Domain seized by the authorities | 2023-07-06 |
 | `Canva` | `https://www.canva.com/p/{account}/` | Received a 403 error | 2020-08-10 | 2021-01-21 |
+| `Clusterdafrica` | `https://clusterdafrica.com/@{account}` | Redirects to a completely new URL | 2023-07-08 |
 | `Delicious` | `https://del.icio.us/{account}` | Site is down | 2020-08-10 | 2021-01-21 |
 | `DIY` | `https://diy.org/{account}` | Requires authentication | 2020-08-10 | 2021-01-21 |
 | `dlive.tv` | `https://dlive.tv/{account}` | The DLiveTV site uses POSTs instead of GETs for profile data access. Because our WMN tools can only do GETs, we cannot assess this site now. In the future, if we add POST abilities, we can send something like `curl 'https://graphigo.prd.dlive.tv/' --data-binary '{"query":"query{userByDisplayName(displayname: \"Potato\") {username displayname avatar partnerStatus followers{totalCount}}}"}'` | 2021-01-20 |
