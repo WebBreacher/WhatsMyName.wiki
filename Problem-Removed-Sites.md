@@ -10,6 +10,7 @@ Site | URL | Issue | Date Removed | Last Checked
 | `authorSTREAM` | `http://www.authorstream.com/{account}` | Domain parked | 2023-07-06 | 2023-07-06 |
 | `Breach Forums` | `https://breached.vc/User-{account}` | Site/Domain seized by the authorities | 2023-07-06 |
 | `Canva` | `https://www.canva.com/p/{account}/` | Received a 403 error | 2020-08-10 | 2021-01-21 |
+| `CloudFlare` | `https://community.cloudflare.com/u/{account}` | Received a 403 error | 2023-07-09 | 2023-07-09 |
 | `Clusterdafrica` | `https://clusterdafrica.com/@{account}` | Redirects to a completely new URL | 2023-07-08 |
 | `Delicious` | `https://del.icio.us/{account}` | Site is down | 2020-08-10 | 2021-01-21 |
 | `DIY` | `https://diy.org/{account}` | Requires authentication | 2020-08-10 | 2021-01-21 |
@@ -18,6 +19,7 @@ Site | URL | Issue | Date Removed | Last Checked
 | `EToro` | `https://www.etoro.com/api/logininfo/v1.1/users/{account}` | Requires authentication | 2023-03-13 | 2023-03-12 |
 | `Facebook` | `http://mbasic.facebook.com/{account}` | Requires authentication | 2021-09-12 | 2021-09-12 |
 | `IGN` | `https://www.ign.com/boards/members/{account}` | Requires authentication | 2020-08-10 | 2021-01-21 |
+| `Mastodon-counter.social` | `https://counter.social/@{account}` | 302's since it's behind CloudFlare now | 2023-07-09 | 2023-07-09 |
 | `Instagram` | `https://www.instagram.com/{account}/` | Requires authentication to go direct to it but am using Picuki to find IG accounts. |  2020-08-10 | 2021-09-11 |
 | `Oracle` | `https://community.oracle.com/people/{account}` | Requires authentication | 2021-01-21 |
 | `Pixiv` | `https://www.pixiv.net/en/users/{account}/` | Requires specific numbers for users accounts | 2020-08-10 | 2021-01-21 |
