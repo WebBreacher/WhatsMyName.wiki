@@ -10,6 +10,7 @@ Site | URL | Issue | Date Removed | Last Checked
 | `Beacons` | `https://beacons.ai/{account}` | CloudFlare | 2024-04-19 | 2024-04-19 |
 | `Breach Forums` | `https://breached.vc/User-{account}` | Site/Domain seized by the authorities | 2023-07-06 |
 | `Canva` | `https://www.canva.com/p/{account}/` | Received a 403 error | 2020-08-10 | 2021-01-21 |
+| `Cash.app` | `https://cash.app/${account}` | CloudFlare | 2024-04-19 | 2024-04-19 |
 | `CloudFlare` | `https://community.cloudflare.com/u/{account}` | Received a 403 error | 2023-07-09 | 2023-07-09 |
 | `Clusterdafrica` | `https://clusterdafrica.com/@{account}` | Redirects to a completely new URL | 2023-07-08 |
 | `Delicious` | `https://del.icio.us/{account}` | Site is down | 2020-08-10 | 2021-01-21 |
